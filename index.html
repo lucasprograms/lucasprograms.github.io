@@ -1,69 +1,58 @@
-<html>
-    <head>
-        <meta name="viewport" content="width=device-width, initial-scale=1">
-        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/meyer-reset/2.0/reset.min.css">
-        <link rel="stylesheet" href="./styles.css">
-        <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">
-        <!--<link href="data:image/x-icon;base-64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI1MDAiIGhlaWdo
-dD0iNTAwIiB2aWV3Qm94PSIwIDAgNTAgNTAiPjxwYXRoIGZpbGw9IiNmYzVkNGIiIGQ9Im00MyA0
-aC0zNmMtMS42NTQgMC0zIDEuMzQ2LTMgM3YzNmMwIDEuNjU0IDEuMzQ2IDMgMyAzaDM2YzEuNjU0
-IDAgMy0xLjM0NiAzLTN2LTM2YzAtMS42NTQtMS4zNDYtMy0zLTNtLTEwLjMgMzIuNGwtNy43LTUt
-Ny43IDUgMi4zLTguOS03LjEtNS44IDkuMi0uNSAzLjMtOC42IDMuMyA4LjYgOS4yLjUtNy4xIDUu
-OCAyLjMgOC45Ii8+PC9zdmc+" rel="icon" type="image/x-icon" />-->
-        <link rel="shortcut icon" type="image/png" href="favicon.png"/>
-        <link rel="shortcut icon" type="image/png" href="https://lucasmcca.in/favicon.png"/>
-    </head>
-    <body class="container-fluid">
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#25143c">
+  <title>Lucas McCain</title>
+  <link rel="icon" href="favicon.png" type="image/png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="site">
+    <header class="intro">
+      <img class="portrait" src="portrait.jpg" alt="Lucas McCain">
+      <div>
         <h1>Lucas McCain</h1>
-        <img id="portrait" src="./portrait.jpg">
-        <h3>Front End Developer</h3>
-        <div class="row pros-and-cons">
-            <label class="col-xs-6 col-sm-4 col-md-3 col-lg-2" for="pros">Pros</label>
-            <label class="col-xs-6 col-sm-4 col-md-3 col-lg-2" for="cons">Cons</label>
-            <div class="col-xs-hidden col-sm-4 col-md-6 col-lg-8" style="height:25px;"></div>
-            <ul id="pros" class="col-xs-6 col-sm-4 col-md-3 col-lg-2">
-                <li><span class="glyphicon glyphicon-ok"></span>Winning smile</li>
-                <li><span class="glyphicon glyphicon-ok"></span><small>Large hands reach many keys</small></li>
-                <li><span class="glyphicon glyphicon-ok"></span>Corrective Lenses</li>
-            </ul>
-            <ul id="cons" class="col-xs-6 col-sm-4 col-md-3 col-lg-2">
-                <li><span class="glyphicon glyphicon-remove"></span>Works too hard</li>
-                <li><span class="glyphicon glyphicon-remove"></span>Cares too much</li>
-                <li><span class="glyphicon glyphicon-remove"></span>Melts in sunlight</li>
-            </ul>
-        </div>
-        <div class="row work-things">
-            <label class="col-xs-12" for="work-experience">Work Experience</label>
-            <ul id="work-experience" class="col-xs-12">
-                <li>Vetro FiberMap - Nov. '18 to <em>present</em></li>
-                <li>Ameriprise Financial (contract) - Nov. '16 to Dec. '17</li>
-                <li>Mic Inc. - Jan. '16 to July '16</li>
-            </ul>
-        </div>
-        <div class="row lil-projectz">
-            <label class="col-xs-12" for="lil-projectz">Little Things:</label>
-            <ul class="col-xs-12">
-                <li><a href="/vfm">Fiber Cables and Lit Buildings of Maine</a></li>
-                <li><a href="https://startuply.me">Start Up Name Generator</a></li>
-            </ul>
-        </div>
-        <div class="row actionable-insights">
-            <label class="link-up col-xs-12" for="contact"><span class="glyphicon glyphicon-arrow-down"></span> GET ACTIONABLE <span class="glyphicon glyphicon-arrow-down"></span></label>
-            <ul id="contact" class="col-xs-12">
-                <li class="email">
-                    <span class="email-label">Contact</span>
-                    <input onclick="this.focus();this.select();" class="email-address hidden" value="lucasprograms@gmail.com" readonly />
-                </li>
-                <li><a href="https://linkedin.com/in/mccainlucas">LinkedIn</li>
-                <li><a href="./ResumeLucasMcCain.pdf" download>Resume</a></li>
-            </ul>
-        </div>
-        <div class="row so-quotable">
-            <span class="col-xs-12">The more common and ideal way to break the doom loop is by investing heavily on automated testing, incremental deployments, and automated monitoring and alerting of production errors.</span>
-            <span class="col-xs-12">- Rajiv Prab</span>
-        </div>
-        <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.2.1/jquery.min.js"></script>
-        <script src="https://cdn.jsdelivr.net/clipboard.js/1.6.0/clipboard.min.js"></script>
-        <script type="text/javascript" src="./index.js"></script>   
-    </body>
+        <p class="subtitle">Front End Developer</p>
+      </div>
+    </header>
+
+    <section class="comparison" aria-label="Pros and cons">
+      <div class="panel">
+        <h2>Pros</h2>
+        <ul>
+          <li>Winning smile</li>
+          <li>Large hands reach many keys</li>
+          <li>Corrective lenses</li>
+        </ul>
+      </div>
+      <div class="panel">
+        <h2>Cons</h2>
+        <ul>
+          <li>Works too hard</li>
+          <li>Cares too much</li>
+          <li>Melts in sunlight</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="panel experience">
+      <h2>Work Experience</h2>
+      <ul>
+        <li>Vetro FiberMap <span>Nov. ’18 to present</span></li>
+        <li>Ameriprise Financial (contract) <span>Nov. ’16 to Dec. ’17</span></li>
+        <li>Mic Inc. <span>Jan. ’16 to July ’16</span></li>
+      </ul>
+    </section>
+
+    <footer class="site-footer">
+      <a class="project" href="https://cheapmeds.lol/">cheapmeds.lol <span aria-hidden="true">↗</span></a>
+      <details class="contact">
+        <summary>Contact</summary>
+        <span>lucasprograms@gmail.com</span>
+      </details>
+    </footer>
+  </main>
+</body>
 </html>
